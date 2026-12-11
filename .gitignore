@@ -1,0 +1,7 @@
+node_modules
+config.local.js
+app/public/dist
+logs
+.elpis
+.DS_Store
+*.log
